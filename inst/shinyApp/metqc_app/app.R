@@ -244,6 +244,17 @@ server <- function(input, output, session) {
     root_session = session
   )
 
+  output$status <- renderText({
+    file_input <- input[["upload-file"]]
+
+    if (is.null(file_input)) {
+      return("No file selected yet.")
+    }
+
+    req(uploaded())
+    paste("Loaded file:", basename(uploaded()$fname))
+  })
+
   mod_help_server(
     "help",
     root_session = session

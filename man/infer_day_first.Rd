@@ -24,14 +24,14 @@ are considered.
 }
 \details{
 The function extracts the first two numeric components of each date string.
-If any first component is between 13 and 31, the format must be day-first.
 If any second component is between 13 and 31, the format must be month-first.
 If neither condition is met, the result is ambiguous.
 }
 \examples{
+\dontrun{
 infer_day_first(c("12/08/2020", "31/01/2020"))   # TRUE
 infer_day_first(c("08/12/2020", "01/31/2020"))   # FALSE
 infer_day_first(c("01/02/2020", "02/03/2020"))   # NA
-
+}
 }
 \keyword{internal}

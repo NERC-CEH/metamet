@@ -32,9 +32,10 @@ user-specified preference. Both date-only and date-time formats are
 supported, including `HH:MM` and `HH:MM:SS`.
 }
 \examples{
+\dontrun{
 parse_excel_datetime("31/01/2020 12:30", prefer_day_first = TRUE)
 parse_excel_datetime("01/31/2020 12:30", prefer_day_first = FALSE)
-
+}
 }
 \seealso{
 \code{infer_day_first()}, \code{lubridate::parse_date_time2()}

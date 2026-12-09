@@ -13,6 +13,15 @@ ggiraph_plot(
 }
 \arguments{
 \item{input_variable}{The name of the variable within the query data frame to plot.}
+
+\item{scale_ref}{Logical. If `TRUE`, reference values are rescaled using a
+linear regression against observed values before plotting.}
+
+\item{point_size}{Numeric. Size of plotted points.}
+
+\item{vars_to_show}{Optional character vector specifying which
+`var_name` values should be included in the plot. If `NULL`, all available
+variables for the selected ICOS variable are displayed.}
 }
 \value{
 OUTPUT_DESCRIPTION

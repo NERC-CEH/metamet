@@ -49,11 +49,11 @@ pad_data <- function(dt, by = NULL, time_name = NULL, v_dates = NULL) {
 
 #' @title detect_gaps
 #' @description Detects any gaps in a data frame representing a time series
-#' @param df A data frame
-#' @param by Time interval of series, Default: '30 min'
+#' @param dt_in A data.frame or data.table containing the time series.
+#' @param expected_interval_mins Expected interval between observations, in minutes.
 #' @param time_name Column name for POSIX date/time variable in df
-#' @return OUTPUT_DESCRIPTION
-#' @details DETAILS
+#' @return A data.table containing rows where the interval differs from
+#' the expected interval.
 #' @examples
 #' \dontrun{
 #' if(interactive()){

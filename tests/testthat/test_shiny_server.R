@@ -5,7 +5,7 @@ app_file <- system.file("shinyApp/metqc_app/app.R", package = "metamet")
 test_that("status output shows 'no file' message before any upload", {
   skip_if_not_installed("shiny")
   shiny::testServer(app_file, {
-    expect_equal(output$status, "No file selected yet.")
+    expect_equal(output$`upload-status`, "No file selected yet.")
   })
 })
 

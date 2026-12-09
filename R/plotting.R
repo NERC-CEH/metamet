@@ -7,6 +7,13 @@
 #' @description Creates an interactive girafe plot, whereby the user can select
 #'   points with dubious quality and impute new values.
 #' @param input_variable The name of the variable within the query data frame to plot.
+#' @param scale_ref Logical. If `TRUE`, reference values are rescaled using a
+#' linear regression against observed values before plotting.
+#' @param point_size Numeric. Size of plotted points.
+#' @param vars_to_show Optional character vector specifying which
+#' `var_name` values should be included in the plot. If `NULL`, all available
+#' variables for the selected ICOS variable are displayed.
+#'
 #' @return OUTPUT_DESCRIPTION
 #' @details DETAILS
 #' @export

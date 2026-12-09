@@ -7,20 +7,18 @@
 detect_gaps(dt_in, expected_interval_mins = NULL, time_name = NULL)
 }
 \arguments{
+\item{dt_in}{A data.frame or data.table containing the time series.}
+
+\item{expected_interval_mins}{Expected interval between observations, in minutes.}
+
 \item{time_name}{Column name for POSIX date/time variable in df}
-
-\item{df}{A data frame}
-
-\item{by}{Time interval of series, Default: '30 min'}
 }
 \value{
-OUTPUT_DESCRIPTION
+A data.table containing rows where the interval differs from
+the expected interval.
 }
 \description{
 Detects any gaps in a data frame representing a time series
-}
-\details{
-DETAILS
 }
 \examples{
 \dontrun{

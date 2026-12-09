@@ -26,10 +26,10 @@ forms. This function provides a lightweight normalization layer so that
 downstream calls to \code{units::set_units()} are less likely to fail.
 }
 \examples{
+\dontrun{
 .normalize_unit_str("celsius")
 .normalize_unit_str("W / m^2")
 .normalize_unit_str("micromol m-2 s-1")
-.normalize_unit_str("unknown_unit")  # unchanged
-
+}
 }
 \keyword{internal}

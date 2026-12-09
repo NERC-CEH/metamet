@@ -17,11 +17,11 @@
 #' downstream calls to \code{units::set_units()} are less likely to fail.
 #'
 #' @examples
+#' \dontrun{
 #' .normalize_unit_str("celsius")
 #' .normalize_unit_str("W / m^2")
 #' .normalize_unit_str("micromol m-2 s-1")
-#' .normalize_unit_str("unknown_unit")  # unchanged
-#'
+#' }
 #' @keywords internal
 .normalize_unit_str <- function(u) {
   lookup <- c(
@@ -71,6 +71,7 @@
 #' @seealso \code{units::set_units()}, \code{units::drop_units()}
 #'
 #' @keywords internal
+#' @noRd
 .convert_col <- function(x, from, to) {
   tryCatch(
     units::drop_units(

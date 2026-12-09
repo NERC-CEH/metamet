@@ -15,15 +15,15 @@
 #'
 #' @details
 #' The function extracts the first two numeric components of each date string.
-#' If any first component is between 13 and 31, the format must be day-first.
 #' If any second component is between 13 and 31, the format must be month-first.
 #' If neither condition is met, the result is ambiguous.
 #'
 #' @examples
+#' \dontrun{
 #' infer_day_first(c("12/08/2020", "31/01/2020"))   # TRUE
 #' infer_day_first(c("08/12/2020", "01/31/2020"))   # FALSE
 #' infer_day_first(c("01/02/2020", "02/03/2020"))   # NA
-#'
+#' }
 #' @keywords internal
 infer_day_first <- function(x, sample_n = 5000L) {
   x <- x[!is.na(x)]
@@ -75,9 +75,10 @@ infer_day_first <- function(x, sample_n = 5000L) {
 #' supported, including `HH:MM` and `HH:MM:SS`.
 #'
 #' @examples
+#' \dontrun{
 #' parse_excel_datetime("31/01/2020 12:30", prefer_day_first = TRUE)
 #' parse_excel_datetime("01/31/2020 12:30", prefer_day_first = FALSE)
-#'
+#' }
 #' @seealso \code{infer_day_first()}, \code{lubridate::parse_date_time2()}
 #'
 #' @keywords internal

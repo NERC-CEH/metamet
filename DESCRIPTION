@@ -12,7 +12,7 @@ LazyData: true
 VignetteBuilder: knitr
 RoxygenNote: 7.3.3
 Encoding: UTF-8
-Suggests: 
+Suggests:
     testthat (>= 3.0.0),
     knitr,
     covr,
@@ -31,6 +31,7 @@ Suggests:
 Depends: 
     R (>= 4.1.0)
 Imports:
+    bit64,
     data.table,
     ggiraph,
     ggplot2,
